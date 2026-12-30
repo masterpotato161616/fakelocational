@@ -1,0 +1,15 @@
+name: FakeLocation
+options:
+  bundleIdPrefix: com.laoda
+targets:
+  FakeLocation:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [FakeLocation]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.laoda.FakeLocation
+        INFOPLIST_FILE: FakeLocation/Info.plist
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
